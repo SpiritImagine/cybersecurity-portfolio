@@ -67,7 +67,7 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ### 🔗 Ready to build your portfolio?
 
-[![Get Template](https://img.shields.io/badge/🛡️_GET_TEMPLATE-000000?style=for-the-badge&logoColor=white)](https://share.google/9rY3A2tGhBrL6A2Zl)
+[![Get Template](https://img.shields.io/badge/🛡️_GET_TEMPLATE-000000?style=for-the-badge&logoColor=white)](https://share.google/FpHLPV7sWOI7pjgsa)
 
 </div>
 
@@ -87,7 +87,7 @@ The design is heavily inspired by the classic hacker aesthetic. We use the `Fira
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0F9B0F?style=for-the-badge&logoColor=white)](https://share.google/9rY3A2tGhBrL6A2Zl)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0F9B0F?style=for-the-badge&logoColor=white)](https://share.google/FpHLPV7sWOI7pjgsa)
 
 </div>
 
@@ -140,7 +140,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building your cybersecurity portfolio today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00D2FF?style=for-the-badge&logoColor=black)](https://share.google/9rY3A2tGhBrL6A2Zl)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00D2FF?style=for-the-badge&logoColor=black)](https://share.google/FpHLPV7sWOI7pjgsa)
 
 <sub>Crafted with precision and ❤️ by the Cybersecurity Portfolio community</sub>
 
